@@ -1,0 +1,10 @@
+{
+  // Worker solo de archivos: Cloudflare no cobra ni limita estas visitas
+  "name": "consejos-en-sobres",
+  "compatibility_date": "2026-12-01",
+  "workers_dev": true,
+  "assets": {
+    "directory": "./",
+    "not_found_handling": "404-page"
+  }
+}
