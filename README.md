@@ -2,9 +2,11 @@
 
 Un sobre metálico de cromos con consejos extrañamente específicos para 2027. Lo rasgas y te tocan tres de los 48.
 
-**Pruébalo:** https://consejos-en-sobres.x69rolex.workers.dev
+**Pruébalo:** https://consejos-en-sobres.rolex-1d1.workers.dev
 
-![Sobres 2027](og.jpg)
+<a href="video/sobres.mp4"><img src="video/sobres.webp" width="320" alt="Vídeo: se rasga el sobre y salen tres cromos"></a>
+
+[Ver el vídeo con sonido](video/sobres.mp4)
 
 ## De dónde salen los consejos
 
@@ -20,6 +22,7 @@ HTML, CSS y JavaScript, sin dependencias ni compilación.
 | `app.js` | Apertura del sobre, sonido, álbum y compartir |
 | `cromos.js` | Los 48 cromos: texto, autor, material y colores |
 | `img/` | Imágenes del sobre y de los cromos |
+| `video/` | El vídeo de presentación (no se sube con la web) |
 | `c/` y `og/` | Página y vista previa de cada cromo al compartirlo |
 
 ## Ábrelo en tu ordenador
